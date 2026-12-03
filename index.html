@@ -9,18 +9,66 @@
 <body>
 
 <header>
-<h1>OFERTAS TOP</h1>
-<p>Las mejores ofertas online</p>
+  <div class="logo">🔥 OFERTAS TOP</div>
+  <input type="text" id="buscador" placeholder="Buscar productos...">
 </header>
 
-<main>
-<div class="producto">
-<h2>Auriculares Bluetooth</h2>
-<p>Gran calidad y precio.</p>
-<a href="#">Comprar</a>
-</div>
-</main>
+<section class="hero">
+  <h1>Las mejores ofertas de Internet</h1>
+  <p>Productos seleccionados para ahorrar dinero y tiempo.</p>
+</section>
+
+<section class="productos">
+
+  <div class="producto">
+    <img src="https://picsum.photos/400/250?1">
+    <h2>Auriculares Bluetooth</h2>
+    <p>Sonido premium y batería de larga duración.</p>
+    <a href="#" target="_blank">Comprar</a>
+  </div>
+
+  <div class="producto">
+    <img src="https://picsum.photos/400/250?2">
+    <h2>Smartwatch Deportivo</h2>
+    <p>Monitoriza tu actividad física y salud.</p>
+    <a href="#" target="_blank">Comprar</a>
+  </div>
+
+  <div class="producto">
+    <img src="https://picsum.photos/400/250?3">
+    <h2>Mini Proyector HD</h2>
+    <p>Convierte cualquier habitación en un cine.</p>
+    <a href="#" target="_blank">Comprar</a>
+  </div>
+
+  <div class="producto">
+    <img src="https://picsum.photos/400/250?4">
+    <h2>Teclado Gamer RGB</h2>
+    <p>Ideal para gaming y productividad.</p>
+    <a href="#" target="_blank">Comprar</a>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Ofertas Top</p>
+  <p>Algunos enlaces pueden generar comisiones de afiliado.</p>
+</footer>
+
+<script>
+const buscador = document.getElementById('buscador');
+
+buscador.addEventListener('keyup', () => {
+  const texto = buscador.value.toLowerCase();
+
+  document.querySelectorAll('.producto').forEach(producto => {
+    producto.style.display =
+      producto.innerText.toLowerCase().includes(texto)
+      ? 'block'
+      : 'none';
+  });
+});
+</script>
 
 </body>
 </html>
-<!-- actualización -->
