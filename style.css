@@ -31,20 +31,6 @@ border:none;
 border-radius:8px;
 }
 
-.hero{
-padding:60px 20px;
-text-align:center;
-background:white;
-}
-
-.hero h1{
-font-size:42px;
-margin-bottom:10px;
-}
-
-.hero p{
-color:#555;
-}
 
 .productos{
 display:grid;
@@ -52,7 +38,18 @@ grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:25px;
 padding:40px;
 }
+<section class="hero">
+    <h1>Las mejores ofertas de Internet</h1>
+    <p>Encuentra productos seleccionados al mejor precio.</p>
+</section>
 
+<section class="filtros">
+    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('tecnologia')">Tecnología</button>
+    <button onclick="filtrar('hogar')">Hogar</button>
+    <button onclick="filtrar('fitness')">Fitness</button>
+    <button onclick="filtrar('mascotas')">Mascotas</button>
+</section>
 .producto{
 background:white;
 border-radius:15px;
